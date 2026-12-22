@@ -7,7 +7,7 @@ battery: 1000mah 3.7V
 
 ap2112k-3.3
 
-pcm5102
+pcm5102A
 
 
 formulas:
