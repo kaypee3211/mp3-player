@@ -1,0 +1,61 @@
+to buy:
+
+display:
+https://allegro.pl/produkt/wyswietlacz-mikrobot-kolorowy-2-8-320x240-tft-lcd-ili9341-spi-8e8a6608-fc8c-468e-ba87-b82bfa5a7b01?offerId=17426719240
+
+battery: 1000mah 3.7V
+
+ap2112k-3.3
+
+pcm5102
+
+
+formulas:
+
+---------------------------------------------------
+Decoupling capacitor:
+
+
+C = (I * deltaT) / deltaV
+
+C      - required capacitance [F]
+I      - current step / load transient (jump in current) [A]
+deltaT - duration of the current spike / response time [s]
+deltaV - maximum allowable voltage drop (voltage sag) [V]
+
+in project case:
+
+
+---------------------------------------------------
+RC module - used in delay esp32 start
+
+r = R * C 
+r - delay time of - seconds
+R - ressistor - OM
+C - condenstator - farad
+
+using this formula you can count condenstator and ressitor needed for exact delay
+
+
+---------------------------------------------------
+
+
+Decoupling capacitor -> about 220uf || 100 | 150
+
+
+--------------------------------------------------
+
+Libraries:
+TFT_eSPI - >
+
+
+
+
+condenstators:
+C_0805_2012Metric - C1,C2,C3
+CP_Elec_6.3x5.4 - C4    !!!!!6.3V OR 10V IN BUYING -> MAX VOLTS 
+
+Potential:
+add also a real time checker of plants watered if they need or dont use another esp32
+
+will be using SMD swtiches to place more buttons on my PCB
